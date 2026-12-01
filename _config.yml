@@ -30,6 +30,7 @@ aux_links:
     - 'https://dssberkeley.org'
 
 links: 
+  feedback_form: "https://docs.google.com/forms/d/e/1FAIpQLSeSUiEa8G0THs9TeC5Fz0PB7lcQV9-gORkQc6xP11le7UI9kg/viewform?usp=header"
   checkpoints:
     checkpoint01: "https://docs.google.com/document/d/1mSICYYRD6nSmzf-y3-0mcEiPynYerFtvyl_OfJUKh5o/edit?usp=sharing"
     checkpoint01_submission: "https://forms.gle/1dWoHDXXE1qqFhVT6"
